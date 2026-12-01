@@ -1,0 +1,6 @@
+torch
+transformers
+accelerate
+datasets
+huggingface_hub
+at LEAST 8gb of RAM
